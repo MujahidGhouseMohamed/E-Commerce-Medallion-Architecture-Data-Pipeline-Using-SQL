@@ -107,6 +107,7 @@ ecommerce-medallion-sql/
 │   ├── 01_bronze_ingestion.sql
 │   ├── 02_silver_transformations.sql
 │   └── 03_gold_star_schema.sql
+|   └── 04_analytics_queries.sql
 ├── airflow/
 |   └── dags/
 |      └── databricks_medallion_etl.py
